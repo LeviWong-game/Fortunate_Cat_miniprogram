@@ -1,0 +1,17 @@
+<view class="page">
+  <view class="hero">
+    <view class="hero-title">我的猫运档案</view>
+    <view class="hero-copy">未来这里会承接会员、积分、订单、隐私授权和未成年人保护设置。</view>
+  </view>
+
+  <view class="section card">
+    <view class="section-title">会员权益草案</view>
+    <view class="benefit" wx:for="{{benefits}}" wx:key="*this">{{item}}</view>
+  </view>
+
+  <view class="section card">
+    <view class="section-title">隐私与 AI 提示</view>
+    <view class="muted">情绪记录、偏好、照片和定位数据应最小化采集，并提供删除入口。AI 生成内容需显著标识。</view>
+  </view>
+</view>
+
