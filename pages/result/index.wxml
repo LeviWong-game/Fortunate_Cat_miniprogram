@@ -1,11 +1,15 @@
 <view class="page">
-  <view class="hero">
+  <view class="hero result-hero">
+    <view class="seal">今日签</view>
     <view class="hero-title">今日关键词：{{result.keyword}}</view>
     <view class="hero-copy">{{result.comfortText}}</view>
   </view>
 
-  <view class="section card">
-    <view class="section-title">灵魂伙伴</view>
+  <view class="section paper-card">
+    <view class="section-head">
+      <view class="section-title">灵魂伙伴</view>
+      <view class="mini-seal">伴</view>
+    </view>
     <view class="pet-panel">
       <view class="pet-symbol">{{result.spiritPet.name}}</view>
       <view class="pet-meta">
@@ -20,7 +24,10 @@
   </view>
 
   <view class="section card">
-    <view class="section-title">推荐饮品</view>
+    <view class="section-head">
+      <view class="section-title">推荐饮品</view>
+      <view class="tea-mark">茶</view>
+    </view>
     <view class="row">
       <view class="drink-name">{{result.drink.name}}</view>
       <view class="price">¥{{result.drink.price}}</view>
@@ -31,7 +38,7 @@
     </view>
   </view>
 
-  <view class="section card">
+  <view class="section paper-card">
     <view class="section-title">一个很小的动作</view>
     <view class="muted">{{result.microAction}}</view>
   </view>

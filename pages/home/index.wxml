@@ -1,11 +1,18 @@
 <view class="page">
   <view class="hero">
+    <view class="seal">猫运茶笺</view>
     <view class="hero-title">今天的猫运，想先听听你的心情</view>
     <view class="hero-copy">把当下情绪转化为一只灵魂猫狗、一杯专属茶饮和一张可以分享的温柔卡片。</view>
   </view>
 
-  <view class="section card">
-    <view class="section-title">今日状态</view>
+  <view class="section paper-card">
+    <view class="section-head">
+      <view>
+        <view class="section-title">今日状态</view>
+        <view class="section-copy">像抽一张茶笺，先把今天轻轻放下来。</view>
+      </view>
+      <view class="mini-seal">今日</view>
+    </view>
     <view class="grid">
       <view class="subtle-card stat-card" wx:for="{{todayStats}}" wx:key="label">
         <view class="label">{{item.label}}</view>
@@ -28,7 +35,7 @@
     </view>
   </view>
 
-  <view class="section card">
+  <view class="section paper-card">
     <view class="section-title">核心入口</view>
     <view class="section-copy">先完成快测拿到今日推荐，也可以直接进入菜单查看完整饮品。</view>
   </view>

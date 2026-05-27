@@ -1,7 +1,11 @@
 <view class="page">
-  <view class="section-title">第 {{currentIndex + 1}} / {{questions.length}} 题</view>
+  <view class="hero test-hero">
+    <view class="seal">快测</view>
+    <view class="hero-title">第 {{currentIndex + 1}} / {{questions.length}} 题</view>
+    <view class="hero-copy">按直觉选择即可，结果只用于生成今日推荐。</view>
+  </view>
   <view class="progress-card">
-    <view class="progress-text">按直觉选择即可，结果只用于生成今日推荐。</view>
+    <view class="progress-text">轻轻选择，不需要解释自己。</view>
   </view>
   <view class="card question-card">
     <view class="question-title">{{questions[currentIndex].title}}</view>

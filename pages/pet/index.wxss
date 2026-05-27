@@ -1,11 +1,15 @@
-.pet-copy {
-  margin-bottom: 22rpx;
+.pet-hero {
+  margin-bottom: 30rpx;
+}
+
+.pet-hero .hero-title {
+  margin-top: 22rpx;
 }
 
 .pet-card {
   display: flex;
   flex-direction: column;
-  gap: 20rpx;
+  gap: 22rpx;
 }
 
 .pet-head {
@@ -18,7 +22,7 @@
 .pet-name {
   font-size: 34rpx;
   font-weight: 700;
-  color: #24382f;
+  color: #263329;
 }
 
 .pet-grid {
@@ -28,5 +32,6 @@
 .small-value {
   font-size: 24rpx;
   line-height: 1.55;
+  color: #4d5137;
 }
 

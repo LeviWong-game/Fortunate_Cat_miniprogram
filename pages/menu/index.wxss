@@ -1,17 +1,21 @@
-.menu-copy {
-  margin-bottom: 22rpx;
+.menu-hero {
+  margin-bottom: 30rpx;
+}
+
+.menu-hero .hero-title {
+  margin-top: 22rpx;
 }
 
 .drink-card {
   display: flex;
   flex-direction: column;
-  gap: 16rpx;
+  gap: 18rpx;
 }
 
 .drink-name {
-  font-size: 30rpx;
+  font-size: 32rpx;
   font-weight: 700;
-  color: #24382f;
+  color: #263329;
   line-height: 1.35;
 }
 
@@ -21,7 +25,7 @@
 
 .price {
   font-size: 30rpx;
-  color: #8d4d2e;
+  color: #8f4b34;
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -31,8 +35,9 @@
 }
 
 .mini {
-  height: 64rpx;
-  border-radius: 10rpx;
+  height: 68rpx;
+  border-radius: 34rpx;
   font-size: 24rpx;
+  box-shadow: none;
 }
 

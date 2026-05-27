@@ -1,6 +1,9 @@
 <view class="page">
-  <view class="section-title">推荐优先，保留完整菜单</view>
-  <view class="section-copy menu-copy">所有饮品以文字卡片呈现，重点看口味、价格、标签和推荐理由。</view>
+  <view class="hero menu-hero">
+    <view class="seal">茶单</view>
+    <view class="hero-title">推荐优先，保留完整菜单</view>
+    <view class="hero-copy">以茶笺卡片呈现口味、价格、标签和推荐理由，让选择更轻松。</view>
+  </view>
   <view class="list">
     <view class="card drink-card" wx:for="{{drinks}}" wx:key="id">
       <view class="row drink-head">
