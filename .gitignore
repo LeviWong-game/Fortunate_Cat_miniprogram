@@ -6,4 +6,4 @@ project.private.config.json
 .idea/
 .vscode/
 .superpowers/
-
+.worktrees/
