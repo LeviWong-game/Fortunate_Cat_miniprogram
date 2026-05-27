@@ -1416,3 +1416,10 @@ Expected:
 - Spec coverage：已覆盖产品框架、页面框架、AI+边界、情绪测试、推荐饮品、宠物福利、会员合规、API 预留、测试和 GitHub 交付。
 - Placeholder scan：计划中没有未完成标记或未定义功能占位；所有代码任务包含具体文件、代码和命令。
 - Type consistency：`buildMoodResult`、`mockData`、`safety`、`analytics` 的函数名在任务之间保持一致。
+
+---
+
+## 七、视觉框架范围补充（2026-05-27）
+
+- 本次 forked workspace 仅调整原生微信小程序 MVP 的视觉框架：移除页面对图片和背景图片的可见依赖，保留既有路由、tabBar 图标路径与交互链路。
+- 页面表达改为卡片、网格、状态 chip、文字层级和结构化占位；仓库中既有素材文件可保留，但当前 UI 不以它们作为展示基础。

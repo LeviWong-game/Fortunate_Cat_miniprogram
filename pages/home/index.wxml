@@ -4,7 +4,15 @@
     <view class="hero-copy">把当下情绪转化为一只灵魂猫狗、一杯专属茶饮和一张可以分享的温柔卡片。</view>
   </view>
 
-  <image class="cover-image" src="{{heroImage}}" mode="aspectFill" />
+  <view class="section card">
+    <view class="section-title">今日状态</view>
+    <view class="grid">
+      <view class="subtle-card stat-card" wx:for="{{todayStats}}" wx:key="label">
+        <view class="label">{{item.label}}</view>
+        <view class="value">{{item.value}}</view>
+      </view>
+    </view>
+  </view>
 
   <view class="section">
     <view class="tag-row">
@@ -18,6 +26,11 @@
       <view class="step-index">{{index + 1}}</view>
       <view>{{item}}</view>
     </view>
+  </view>
+
+  <view class="section card">
+    <view class="section-title">核心入口</view>
+    <view class="section-copy">先完成快测拿到今日推荐，也可以直接进入菜单查看完整饮品。</view>
   </view>
 
   <view class="action-bar">

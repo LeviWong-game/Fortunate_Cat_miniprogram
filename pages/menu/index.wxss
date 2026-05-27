@@ -1,36 +1,38 @@
+.menu-copy {
+  margin-bottom: 22rpx;
+}
+
 .drink-card {
   display: flex;
-  gap: 20rpx;
-}
-
-.drink-image {
-  width: 170rpx;
-  height: 220rpx;
-  border-radius: 14rpx;
-  flex-shrink: 0;
-}
-
-.drink-content {
-  flex: 1;
-  min-width: 0;
+  flex-direction: column;
+  gap: 16rpx;
 }
 
 .drink-name {
   font-size: 30rpx;
   font-weight: 700;
   color: #24382f;
+  line-height: 1.35;
+}
+
+.drink-head {
+  align-items: flex-start;
 }
 
 .price {
   font-size: 30rpx;
   color: #8d4d2e;
   font-weight: 700;
+  flex-shrink: 0;
+}
+
+.reason {
+  margin-top: -4rpx;
 }
 
 .mini {
   height: 64rpx;
-  border-radius: 32rpx;
+  border-radius: 10rpx;
   font-size: 24rpx;
-  margin-top: 18rpx;
 }
 

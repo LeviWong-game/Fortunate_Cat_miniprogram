@@ -1,3 +1,16 @@
+.progress-card {
+  margin-top: 12rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 12rpx;
+  background: #eee7dc;
+}
+
+.progress-text {
+  font-size: 24rpx;
+  line-height: 1.5;
+  color: #74675a;
+}
+
 .question-card {
   margin-top: 28rpx;
 }
@@ -18,10 +31,11 @@
 
 .option {
   padding: 26rpx 24rpx;
-  border-radius: 16rpx;
+  border-radius: 12rpx;
   background: #f1e4d3;
   color: #3b2f25;
   font-size: 30rpx;
+  line-height: 1.45;
 }
 
 .test-note {

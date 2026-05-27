@@ -1,13 +1,24 @@
 <view class="page">
   <view class="section-title">真实宠物 IP 与福利透明</view>
+  <view class="section-copy pet-copy">宠物页面只展示角色、出勤状态和互动边界，避免用照片作为主要信息入口。</view>
   <view class="list">
     <view class="card pet-card" wx:for="{{pets}}" wx:key="id">
-      <image class="pet-image" src="{{item.image}}" mode="aspectFill" />
-      <view class="pet-info">
-        <view class="pet-name">{{item.name}}</view>
-        <view class="muted">{{item.role}}</view>
-        <view class="status">{{item.status}}</view>
-        <view class="boundary">{{item.boundary}}</view>
+      <view class="pet-head">
+        <view>
+          <view class="pet-name">{{item.name}}</view>
+          <view class="muted">{{item.role}}</view>
+        </view>
+        <view class="chip">{{item.species}}</view>
+      </view>
+      <view class="grid pet-grid">
+        <view class="subtle-card">
+          <view class="label">今日状态</view>
+          <view class="value small-value">{{item.status}}</view>
+        </view>
+        <view class="subtle-card">
+          <view class="label">互动边界</view>
+          <view class="value small-value">{{item.boundary}}</view>
+        </view>
       </view>
     </view>
   </view>

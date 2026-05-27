@@ -1,17 +1,18 @@
+.pet-copy {
+  margin-bottom: 22rpx;
+}
+
 .pet-card {
   display: flex;
-  gap: 22rpx;
+  flex-direction: column;
+  gap: 20rpx;
 }
 
-.pet-image {
-  width: 190rpx;
-  height: 240rpx;
-  border-radius: 16rpx;
-  flex-shrink: 0;
-}
-
-.pet-info {
-  flex: 1;
+.pet-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18rpx;
 }
 
 .pet-name {
@@ -20,17 +21,12 @@
   color: #24382f;
 }
 
-.status {
-  margin-top: 14rpx;
-  color: #355e48;
-  font-size: 26rpx;
-  font-weight: 700;
+.pet-grid {
+  grid-template-columns: 1fr;
 }
 
-.boundary {
-  margin-top: 14rpx;
+.small-value {
   font-size: 24rpx;
-  color: #7b6c5d;
-  line-height: 1.6;
+  line-height: 1.55;
 }
 

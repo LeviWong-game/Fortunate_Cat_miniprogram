@@ -6,20 +6,26 @@
 
   <view class="section card">
     <view class="section-title">灵魂伙伴</view>
-    <view class="row">
-      <view>
+    <view class="pet-panel">
+      <view class="pet-symbol">{{result.spiritPet.name}}</view>
+      <view class="pet-meta">
         <view class="pet-name">{{result.spiritPet.name}}</view>
-        <view class="muted">{{result.spiritPet.role}} · {{result.spiritPet.status}}</view>
+        <view class="tag-row">
+          <view class="chip">{{result.spiritPet.role}}</view>
+          <view class="chip">{{result.spiritPet.status}}</view>
+        </view>
       </view>
-      <image class="avatar" src="{{result.spiritPet.image}}" mode="aspectFill" />
     </view>
     <view class="boundary">{{result.spiritPet.boundary}}</view>
   </view>
 
   <view class="section card">
     <view class="section-title">推荐饮品</view>
-    <view class="drink-name">{{result.drink.name}}</view>
-    <view class="muted">{{result.drink.reason}}</view>
+    <view class="row">
+      <view class="drink-name">{{result.drink.name}}</view>
+      <view class="price">¥{{result.drink.price}}</view>
+    </view>
+    <view class="muted drink-reason">{{result.drink.reason}}</view>
     <view class="tag-row">
       <view class="tag" wx:for="{{result.drink.tags}}" wx:key="*this">{{item}}</view>
     </view>

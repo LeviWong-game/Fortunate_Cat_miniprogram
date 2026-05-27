@@ -1,7 +1,30 @@
-.avatar {
-  width: 150rpx;
-  height: 150rpx;
-  border-radius: 20rpx;
+.pet-panel {
+  display: flex;
+  gap: 20rpx;
+  align-items: stretch;
+}
+
+.pet-symbol {
+  width: 156rpx;
+  min-height: 156rpx;
+  border-radius: 14rpx;
+  background: #e8eadf;
+  color: #2f4e3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18rpx;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 30rpx;
+  line-height: 1.25;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.pet-meta {
+  flex: 1;
+  min-width: 0;
 }
 
 .pet-name,
@@ -10,6 +33,17 @@
   font-weight: 700;
   color: #24382f;
   margin-bottom: 10rpx;
+}
+
+.price {
+  font-size: 30rpx;
+  color: #8d4d2e;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.drink-reason {
+  margin-bottom: 16rpx;
 }
 
 .boundary {

@@ -1,9 +1,6 @@
-.cover-image {
-  width: 100%;
-  height: 520rpx;
-  margin-top: 24rpx;
-  border-radius: 18rpx;
-  display: block;
+.stat-card {
+  min-height: 112rpx;
+  box-sizing: border-box;
 }
 
 .step {
@@ -22,7 +19,7 @@
 .step-index {
   width: 44rpx;
   height: 44rpx;
-  border-radius: 50%;
+  border-radius: 8rpx;
   background: #355e48;
   color: #fffaf2;
   display: flex;
